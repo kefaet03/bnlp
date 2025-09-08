@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load the Excel file
-df = pd.read_excel("bangla_stopwords.xlsx")
+df = pd.read_csv("bangla_stopwords.csv")
 
 # Specify the column name you want to extract
 column_name = "word_list"
